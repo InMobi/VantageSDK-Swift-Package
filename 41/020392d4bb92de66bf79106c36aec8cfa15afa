@@ -1,0 +1,23 @@
+.gitignore
+  s_74aa2d1dfb676e::t_fb5ef9e98b2807 1-16
+README.md
+  s_74aa2d1dfb676e::t_f4abb17dc00b0b 1-79
+Package.swift
+  s_74aa2d1dfb676e::t_feb1a5207d387f 49-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "41020392d4bb92de66bf79106c36aec8cfa15afa",
+  "prompts": {},
+  "sessions": {
+    "s_74aa2d1dfb676e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6866353a-b0f7-4042-98af-2c0db5ccf6d8",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Rajat Kasliwal <rajat.kasliwal@inmobi.com>"
+    }
+  }
+}
