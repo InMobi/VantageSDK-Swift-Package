@@ -46,9 +46,6 @@ let package = Package(
                 )
             ],
             path: "Sources/VantageAdsDependencies",
-            resources: [
-                .copy("PrivacyInfo.xcprivacy")
-            ],
             linkerSettings: [
                 .linkedFramework("WebKit")
             ]
