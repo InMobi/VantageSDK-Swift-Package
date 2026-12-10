@@ -64,16 +64,6 @@ If your app already uses Google Mobile Ads or InMobiSDK, make sure its version
 satisfies the ranges above. Otherwise Swift Package Manager will report a
 version conflict.
 
-## Privacy
-
-The SDK ships with a privacy manifest (`PrivacyInfo.xcprivacy`). It declares no
-tracking and no collected data types, and one required-reason API
-(`UserDefaults`, reason `CA92.1`).
-
-## Documentation
-
-Visit [http://www.inmobi.com/sdk](http://www.inmobi.com/sdk) for full documentation.
-
 ## License
 
 See [LICENSE](LICENSE).
